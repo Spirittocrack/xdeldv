@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Havali55/borsa-zeka",
+  "title": "Borsa Zekâ",
+  "description": "Borsa İstanbul (BIST) ve ABD hisseleri: canlı veri, 16 gösterge, tarayıcı, backtest, haber, portföy",
+  "repository": {
+    "url": "https://github.com/Havali55/borsa-zeka",
+    "source": "github"
+  },
+  "websiteUrl": "https://borsa-zeka.vercel.app",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Havali55/borsa-zeka/main/plugin/.claude-plugin/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "1024x1024"
+      ]
+    }
+  ],
+  "version": "1.1.1",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/Havali55/borsa-zeka/releases/download/v1.1.0/borsa-zeka.mcpb",
+      "fileSha256": "39977c136d97913bfd1334aab3d3b48238b32c6f5098549919e96a77dd8ebd6a",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://borsa-zeka.vercel.app/api/mcp"
+    }
+  ]
+}
